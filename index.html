@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta http-equiv="X-Frame-Options" content="DENY">
+  <meta name="referrer" content="no-referrer-when-downgrade">
+  <!-- Falls du später Formspree oder Web3Forms nutzt, sind beide Hosts unten schon freigegeben -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; connect-src 'self' https://formspree.io https://api.web3forms.com; img-src 'self' data:;">
+  <meta name="robots" content="index, follow, noarchive">
+
+  <title>Salty Moms Studio – Pre- &amp; Postnatal Fitness für Mamas</title>
+  <meta name="description" content="Zertifiziertes Pre- &amp; Postnatal Training für Mamas: in der Schwangerschaft, nach der Geburt und im Mama-Alltag. 4 kurze Fragen – dann meldet sich Tatjana persönlich.">
+  <meta name="keywords" content="Schwangerschaftsfitness, Postnatal Training, Pre-Natal Fitness, Mama Fitness, Beckenboden Training, Schwangerschaft Sport, nach Geburt trainieren, Personal Training Mama, Online Fitness Mama Deutschland">
+  <meta name="author" content="Tatjana Golling – Salty Moms Studio">
+  <meta name="geo.region" content="DE-BW">
+  <meta name="geo.placename" content="Deutschland">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://saltymoms.studio/">
+  <meta property="og:title" content="Salty Moms Studio – Pre- &amp; Postnatal Fitness für Mamas">
+  <meta property="og:description" content="Stark in jeder Phase als Mama – persönlich begleitet von Tatjana. 4 kurze Fragen, dann geht’s los.">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:site_name" content="Salty Moms Studio">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Salty Moms Studio – Pre- &amp; Postnatal Fitness für Mamas">
+  <meta name="twitter:description" content="Stark in jeder Phase als Mama – persönlich begleitet von Tatjana.">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Salty Moms Studio",
+    "description": "Zertifiziertes Pre- und Postnatal Fitness Training für Mamas mit persönlicher 1:1 Betreuung.",
+    "url": "https://saltymoms.studio",
+    "logo": "https://saltymoms.studio/favicon.ico",
+    "email": "saltymomsstudio@gmail.com",
+    "founder": { "@type": "Person", "name": "Tatjana Golling" },
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Bergheimer Str. 104",
+      "addressLocality": "Heidelberg",
+      "postalCode": "69115",
+      "addressRegion": "Baden-Württemberg",
+      "addressCountry": "DE"
+    },
+    "areaServed": { "@type": "Country", "name": "Deutschland" },
+    "serviceType": ["Schwangerschaftsfitness", "Postnatal Training", "Pre-Natal Fitness", "1:1 Online-Coaching"],
+    "sameAs": ["https://www.instagram.com/saltymoms.studio"]
+  }
+  </script>
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #F9F2E7;
+      --bg-deep: #F1E7D6;
+      --card: #FFFFFF;
+      --ink: #2A2622;
+      --ink-2: #6B6358;
+      --gold: #B8913A;
+      --gold-bright: #CDA64E;
+      --gold-deep: #8C6C22;
+      --line: rgba(42,38,34,0.10);
+      --serif: 'Instrument Serif', Georgia, serif;
+      --sans: 'Instrument Sans', system-ui, -apple-system, sans-serif;
+      --pad: clamp(1.25rem, 6vw, 2.5rem);
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+    body {
+      background: var(--bg); color: var(--ink);
+      font-family: var(--sans); font-size: 1rem; line-height: 1.65;
+      -webkit-font-smoothing: antialiased; overflow-x: hidden;
+    }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 0 var(--pad); }
+    em { font-family: var(--serif); font-style: italic; font-weight: 400; color: var(--gold); }
+    h1, h2, h3 { font-family: var(--serif); font-weight: 400; line-height: 1.08; letter-spacing: -0.01em; }
+    .eyebrow {
+      font-size: 0.72rem; font-weight: 600; letter-spacing: 0.26em;
+      text-transform: uppercase; color: var(--gold-deep);
+    }
+
+    /* NAV */
+    nav {
+      position: sticky; top: 0; z-index: 50;
+      background: rgba(249,242,231,0.92);
+      backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--line);
+    }
+    nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 72px; }
+    .logo { font-family: var(--serif); font-size: 1.55rem; color: var(--ink); text-decoration: none; }
+    .logo span { color: var(--gold); }
+    .btn {
+      display: inline-block; font-family: var(--sans); font-size: 0.95rem; font-weight: 600;
+      letter-spacing: 0.06em; text-decoration: none; cursor: pointer; border: 0;
+      padding: 0.95rem 1.7rem; border-radius: 12px;
+      background: var(--ink); color: var(--gold-bright);
+      transition: transform 0.2s, background 0.2s;
+    }
+    .btn:hover { transform: translateY(-1px); background: #3a342d; }
+    .btn-sm { padding: 0.75rem 1.3rem; font-size: 0.85rem; }
+    .btn-gold { background: var(--gold-bright); color: var(--ink); }
+    .btn-gold:hover { background: #d9b45f; }
+    .btn:disabled { opacity: 0.4; cursor: not-allowed; transform: none; }
+    .btn-ghost { background: none; color: var(--ink-2); padding-left: 0.4rem; padding-right: 0.4rem; font-weight: 500; }
+    .btn-ghost:hover { background: none; color: var(--ink); transform: none; }
+
+    /* HERO + QUIZ */
+    #start { padding: 3.2rem 0 4rem; text-align: center; }
+    #start h1 { font-size: clamp(2.4rem, 9.5vw, 4.4rem); margin: 1rem auto 1.1rem; max-width: 14ch; }
+    .lead { color: var(--ink-2); max-width: 44ch; margin: 0 auto 2.2rem; }
+
+    .quiz {
+      background: var(--card); border-radius: 28px; text-align: left;
+      max-width: 640px; margin: 0 auto; padding: clamp(1.5rem, 5vw, 2.6rem);
+      box-shadow: 0 10px 40px rgba(140,108,34,0.10);
+    }
+    .progress { display: flex; gap: 0.5rem; margin-bottom: 1.6rem; }
+    .progress div { flex: 1; }
+    .progress i { display: block; height: 3px; border-radius: 3px; background: var(--line); margin-bottom: 0.45rem; transition: background 0.3s; }
+    .progress span { font-size: 0.68rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink-2); }
+    .progress .on i { background: var(--gold); }
+    .progress .on span { color: var(--gold-deep); font-weight: 600; }
+    .quiz h2 { font-size: clamp(1.7rem, 6vw, 2.2rem); margin-bottom: 0.4rem; }
+    .quiz .hint { color: var(--ink-2); font-size: 0.9rem; margin-bottom: 1.3rem; }
+    .opts { display: grid; gap: 0.6rem; margin-bottom: 1.2rem; }
+    .opt {
+      display: block; width: 100%; text-align: left; font: inherit; color: var(--ink);
+      background: var(--bg); border: 1.5px solid transparent; border-radius: 14px;
+      padding: 0.95rem 1.1rem; cursor: pointer; line-height: 1.4;
+      transition: border-color 0.2s, background 0.2s;
+    }
+    .opt:hover { border-color: var(--gold-bright); }
+    .opt.sel { border-color: var(--ink); background: #F6EBD3; }
+    .opt small { display: block; color: var(--ink-2); font-size: 0.82rem; margin-top: 0.1rem; }
+    .quiz textarea, .quiz input[type=text], .quiz input[type=email] {
+      width: 100%; font: inherit; color: var(--ink); background: var(--bg);
+      border: 1.5px solid transparent; border-radius: 14px; padding: 0.9rem 1.1rem; margin-bottom: 0.7rem;
+    }
+    .quiz textarea { min-height: 76px; resize: vertical; }
+    .quiz input:focus, .quiz textarea:focus { outline: none; border-color: var(--gold); }
+    .consent { display: flex; gap: 0.7rem; align-items: flex-start; font-size: 0.8rem; color: var(--ink-2); line-height: 1.5; margin: 0.4rem 0 1.2rem; }
+    .consent input { margin-top: 0.2rem; accent-color: var(--ink); width: 18px; height: 18px; flex: none; }
+    .consent a { color: var(--gold-deep); }
+    .nav-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .err { color: #9a3b2e; font-size: 0.85rem; margin-bottom: 0.8rem; display: none; }
+    .done { text-align: center; padding: 1rem 0; }
+    .done h2 { margin-bottom: 0.8rem; }
+    .done p { color: var(--ink-2); margin-bottom: 1.4rem; }
+
+    /* SECTIONS */
+    section.s { padding: clamp(3.2rem, 8vw, 5rem) 0; }
+    section.alt { background: var(--bg-deep); }
+    .s h2 { font-size: clamp(2rem, 7vw, 3.2rem); margin: 0.7rem 0 1.2rem; }
+
+    .about { display: grid; gap: 2.2rem; }
+    .about-big { font-family: var(--serif); font-size: clamp(2.6rem, 10vw, 4.4rem); line-height: 1; }
+    .stats { display: flex; gap: 1.6rem; flex-wrap: wrap; margin-top: 1.6rem; }
+    .stat b { display: block; font-family: var(--serif); font-weight: 400; font-size: 2rem; color: var(--gold); line-height: 1.1; }
+    .stat span { font-size: 0.8rem; color: var(--ink-2); }
+    .about p { color: var(--ink-2); }
+    .keys { display: flex; gap: 0.6rem; flex-wrap: wrap; margin-top: 1.4rem; }
+    .keys span { font-size: 0.85rem; background: var(--card); border-radius: 999px; padding: 0.45rem 1rem; }
+
+    .cards { display: grid; gap: 1rem; margin-top: 1.6rem; }
+    .card { background: var(--card); border-radius: 22px; padding: 1.7rem; box-shadow: 0 6px 24px rgba(140,108,34,0.07); }
+    .card .eyebrow { display: block; margin-bottom: 0.6rem; }
+    .card h3 { font-size: 1.9rem; margin-bottom: 0.2rem; }
+    .card p { color: var(--ink-2); font-size: 0.95rem; margin-top: 0.7rem; }
+    .card a { display: inline-block; margin-top: 1rem; color: var(--ink); font-weight: 600; font-size: 0.9rem; text-decoration: none; border-bottom: 1.5px solid var(--gold-bright); }
+
+    .quote p { font-size: 0.95rem; color: var(--ink); }
+    .quote .who { font-size: 0.78rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold-deep); margin-top: 1rem; font-weight: 600; }
+
+    #cta { background: var(--ink); color: var(--bg); text-align: center; padding: clamp(3.5rem, 9vw, 5.5rem) 0; }
+    #cta h2 { font-size: clamp(2.1rem, 8vw, 3.6rem); margin: 0 auto 1.6rem; max-width: 16ch; }
+    #cta .sub { margin-top: 1.3rem; font-size: 0.9rem; color: rgba(249,242,231,0.6); }
+    #cta .sub a { color: var(--gold-bright); }
+
+    footer { background: var(--ink); color: rgba(249,242,231,0.5); border-top: 1px solid rgba(249,242,231,0.1); padding: 1.8rem 0; font-size: 0.78rem; }
+    footer .wrap { display: flex; flex-wrap: wrap; gap: 1rem 2rem; align-items: center; justify-content: space-between; }
+    footer ul { display: flex; gap: 1.4rem; list-style: none; }
+    footer a { color: rgba(249,242,231,0.7); text-decoration: none; }
+    footer a:hover { color: var(--gold-bright); }
+
+    @media (min-width: 760px) {
+      .about { grid-template-columns: 1fr 1.1fr; align-items: center; gap: 4rem; }
+      .cards { grid-template-columns: repeat(3, 1fr); }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#">Salty <span>Moms</span></a>
+    <a class="btn btn-sm" href="#start">Jetzt starten</a>
+  </div>
+</nav>
+
+<!-- HERO + FRAGEBOGEN -->
+<section id="start">
+  <div class="wrap">
+    <p class="eyebrow">Pre- &amp; Postnatal Fitness</p>
+    <h1>Fühl dich <em>stark</em> – in jeder Phase als Mama.</h1>
+    <p class="lead">Dein Einstieg – lerne mich kennen 🤍 Vier kurze Fragen, zwei Minuten. Danach meldet sich Tatjana persönlich mit einem Vorschlag, der zu dir passt.</p>
+
+    <div class="quiz" id="quiz" aria-live="polite"></div>
+  </div>
+</section>
+
+<!-- ÜBER MICH -->
+<section class="s alt" id="about">
+  <div class="wrap about">
+    <div>
+      <div class="about-big">Stark.<br><em>Sicher.</em><br>Mama.</div>
+      <div class="stats">
+        <div class="stat"><b>60+</b><span>Mamas begleitet</span></div>
+        <div class="stat"><b>1:1</b><span>persönlich</span></div>
+        <div class="stat"><b>Pre &amp; Post</b><span>spezialisiert</span></div>
+      </div>
+    </div>
+    <div>
+      <p class="eyebrow">Über mich</p>
+      <h2>Ich bin <em>Tatjana</em>.</h2>
+      <p>Zertifizierte Trainerin für Pre- &amp; Postnatal Fitness. Ich begleite dich durch eine der wichtigsten Phasen deines Lebens – damit du dich stark, sicher und selbstbewusst in deinem Körper fühlst. Kein Standardplan, sondern Training, das zu deinem Alltag passt.</p>
+      <div class="keys"><span>Kein 08/15</span><span>Kein Druck</span><span>Von zu Hause</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ANGEBOTE -->
+<section class="s" id="offers">
+  <div class="wrap">
+    <p class="eyebrow">Angebote</p>
+    <h2>Für jede <em>Phase</em> das Passende.</h2>
+    <div class="cards">
+      <div class="card">
+        <span class="eyebrow">Schwanger</span>
+        <h3>Schwanger in <em>Shape</em></h3>
+        <p>Sicher durch jedes Trimester: wohl im Körper, fit im Alltag und gut vorbereitet auf die Zeit mit Baby. Einstieg jederzeit möglich.</p>
+        <a href="#start">Passt zu mir →</a>
+      </div>
+      <div class="card">
+        <span class="eyebrow">Frischgebackene Mama</span>
+        <h3>Rückbildung <em>Plus</em></h3>
+        <p>Körpermitte und Beckenboden gezielt stabilisieren, sanft wieder einsteigen – individuell auf deine Ziele abgestimmt.</p>
+        <a href="#start">Passt zu mir →</a>
+      </div>
+      <div class="card">
+        <span class="eyebrow">Routinierte Mama</span>
+        <h3>Return to <em>Fitness</em></h3>
+        <p>Kraft und Ausdauer aufbauen, mit einer Struktur, die in deinen Alltag passt. Dein Weg zurück zu dir.</p>
+        <a href="#start">Passt zu mir →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STIMMEN -->
+<section class="s alt" id="social">
+  <div class="wrap">
+    <p class="eyebrow">Kundenstimmen</p>
+    <h2>Was Mamas <em>sagen</em>.</h2>
+    <div class="cards">
+      <div class="card quote">
+        <p>„Ich bin in der Form meines Lebens. Erst mit Tatjana als Trainerin habe ich wirklich Spaß am Training gefunden. Durch unser gezieltes Training fühle ich mich wieder richtig wohl in meinem Körper.“</p>
+        <div class="who">Caroline (33) · Return to Fitness</div>
+      </div>
+      <div class="card quote">
+        <p>„Tatjana hat mir gezeigt, dass es auch einen anderen Weg gibt. Sie hat es geschafft, dass ich mich auch mit Babybauch und Kleinkind im Alltag stark und selbstbewusst fühle. Ich empfehle sie von Herzen jeder Mama oder Mama-to-be.“</p>
+        <div class="who">Julia (32) · Schwanger in Shape</div>
+      </div>
+      <div class="card quote">
+        <p>„Tatjana ist sehr individuell auf meine wöchentlichen Fortschritte eingegangen. Nach 8 Wochen habe ich mich bereit gefühlt, mich an meine Sportroutine vor der Schwangerschaft wieder ranzutrauen sowie im Alltag wieder alles zu bewältigen.“</p>
+        <div class="who">Alexandra (33) · Rückbildung Plus</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section id="cta">
+  <div class="wrap">
+    <h2>Bereit, dich wieder <em>stark</em> zu fühlen?</h2>
+    <a class="btn btn-gold" href="#start">Fragebogen starten</a>
+    <p class="sub">Lieber direkt schreiben? <a href="https://www.instagram.com/saltymoms.studio" target="_blank" rel="noopener">@saltymoms.studio</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Salty Moms Studio · Tatjana</span>
+    <ul>
+      <li><a href="datenschutz.html">Datenschutz</a></li>
+      <li><a href="impressum.html">Impressum</a></li>
+      <li><a href="https://www.instagram.com/saltymoms.studio" target="_blank" rel="noopener">Instagram</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script>
+(function () {
+  // Optional: Formspree-/Web3Forms-URL eintragen, dann werden Anfragen direkt dorthin gesendet.
+  // Leer = der Fragebogen öffnet eine vorausgefüllte E-Mail.
+  var FORM_ENDPOINT = '';
+  var MAIL = 'saltymomsstudio' + '@' + 'gmail.com';
+
+  // multi: true = Mehrfachauswahl, false = eine Antwort (springt direkt weiter)
+  var Q = [
+    { tab: 'Phase', title: 'In welcher Lebensphase befindest du dich gerade?', multi: false, opts: [
+      '🤰 Ich bin schwanger', '🤱 Ich bin frisch Mama geworden', '🌸 Ich bin schon länger Mama und möchte wieder in meine Kraft finden'] },
+    { tab: 'Wunsch', title: 'Was wünschst du dir von unserem Training am meisten?', multi: true, opts: [
+      'Kraft & Stabilität aufbauen', 'Meinen Beckenboden stärken', 'Beschwerden lindern & mich wohler fühlen', 'Wieder Vertrauen in meinen Körper gewinnen', 'Entspannung & Zeit für mich'] },
+    { tab: 'Körper', title: 'Wie fühlst du dich aktuell in deinem Körper?', multi: false, opts: [
+      'Ich fühle mich fit und voller Energie', 'Ich fühle mich oft müde und erschöpft', 'Ich fühle mich unsicher und möchte wieder Vertrauen gewinnen', 'Ich habe körperliche Beschwerden oder Einschränkungen'] },
+    { tab: 'Training', title: 'Was ist dir beim Training besonders wichtig?', multi: true, opts: [
+      'Individuelle Betreuung & Sicherheit', 'Sanfter Einstieg ohne Druck', 'Kraftvoll & effektiv trainieren', 'Zeit für mich und mein Wohlbefinden'] }
+  ];
+  var CONTACT = Q.length, DONE = Q.length + 1;
+  var S = { step: 0, a: [[], [], [], []], name: '', email: '', mode: '' };
+  var root = document.getElementById('quiz');
+
+  function el(tag, cls, txt) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (txt != null) e.textContent = txt;
+    return e;
+  }
+
+  function progress() {
+    var p = el('div', 'progress');
+    Q.forEach(function (q, i) {
+      var d = el('div', i <= S.step ? 'on' : '');
+      d.appendChild(el('i'));
+      d.appendChild(el('span', null, (i + 1) + ' · ' + q.tab));
+      p.appendChild(d);
+    });
+    return p;
+  }
+
+  function render() {
+    root.innerHTML = '';
+    if (S.step === CONTACT) return renderContact();
+    if (S.step === DONE) return renderDone();
+    var q = Q[S.step], sel = S.a[S.step];
+    root.appendChild(progress());
+    root.appendChild(el('h2', null, q.title));
+    root.appendChild(el('p', 'hint', q.multi ? 'Mehrfachauswahl möglich.' : 'Wähle, was am besten passt.'));
+    var o = el('div', 'opts');
+    q.opts.forEach(function (t) {
+      var on = sel.indexOf(t) > -1;
+      var b = el('button', 'opt' + (on ? ' sel' : ''), t);
+      b.type = 'button';
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      b.onclick = function () {
+        if (q.multi) {
+          var i = sel.indexOf(t); if (i > -1) sel.splice(i, 1); else sel.push(t);
+          render();
+        } else {
+          S.a[S.step] = [t]; S.step++; render();
+        }
+      };
+      o.appendChild(b);
+    });
+    root.appendChild(o);
+
+    var r = el('div', 'nav-row');
+    var back = el('button', 'btn btn-ghost', '← Zurück'); back.type = 'button';
+    if (S.step === 0) back.style.visibility = 'hidden';
+    back.onclick = function () { S.step--; render(); };
+    r.appendChild(back);
+    if (q.multi || sel.length) {
+      var next = el('button', 'btn', 'Weiter'); next.type = 'button';
+      next.disabled = sel.length === 0;
+      next.onclick = function () { S.step++; render(); };
+      r.appendChild(next);
+    }
+    root.appendChild(r);
+  }
+
+  function renderContact() {
+    root.appendChild(el('h2', null, 'Fast geschafft 🤍'));
+    root.appendChild(el('p', 'hint', 'Wohin darf Tatjana sich mit deinem persönlichen Vorschlag melden?'));
+    var n = el('input'); n.type = 'text'; n.placeholder = 'Vorname'; n.value = S.name; n.autocomplete = 'given-name';
+    var m = el('input'); m.type = 'email'; m.placeholder = 'E-Mail-Adresse'; m.value = S.email; m.autocomplete = 'email';
+    root.appendChild(n); root.appendChild(m);
+
+    var c = el('label', 'consent');
+    var cb = el('input'); cb.type = 'checkbox';
+    var span = el('span');
+    span.appendChild(document.createTextNode('Ich willige ein, dass meine Angaben (auch zu Schwangerschaft und körperlichem Befinden) zur persönlichen Rückmeldung verarbeitet werden. Widerruf jederzeit möglich. Details in der '));
+    var a = el('a', null, 'Datenschutzerklärung'); a.href = 'datenschutz.html'; a.target = '_blank';
+    span.appendChild(a); span.appendChild(document.createTextNode('.'));
+    c.appendChild(cb); c.appendChild(span);
+    root.appendChild(c);
+
+    var err = el('div', 'err'); root.appendChild(err);
+    var r = el('div', 'nav-row');
+    var back = el('button', 'btn btn-ghost', '← Zurück'); back.type = 'button';
+    back.onclick = function () { S.name = n.value; S.email = m.value; S.step = CONTACT - 1; render(); };
+    var go = el('button', 'btn', 'Absenden'); go.type = 'button';
+    go.onclick = function () {
+      S.name = n.value.trim(); S.email = m.value.trim();
+      if (!S.name || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(S.email)) { err.textContent = 'Bitte gib deinen Vornamen und eine gültige E-Mail-Adresse an.'; err.style.display = 'block'; return; }
+      if (!cb.checked) { err.textContent = 'Bitte bestätige die Einwilligung, damit ich dir antworten kann.'; err.style.display = 'block'; return; }
+      submit();
+    };
+    r.appendChild(back); r.appendChild(go);
+    root.appendChild(r);
+  }
+
+  function summary() {
+    var t = 'Name: ' + S.name + '\nE-Mail: ' + S.email;
+    Q.forEach(function (q, i) { t += '\n\n' + (i + 1) + '. ' + q.title + '\n' + S.a[i].join('\n'); });
+    return t;
+  }
+
+  function submit() {
+    if (FORM_ENDPOINT) {
+      var body = { name: S.name, email: S.email };
+      Q.forEach(function (q, i) { body[(i + 1) + ' ' + q.tab] = S.a[i].join('; '); });
+      fetch(FORM_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(body) })
+        .then(function (r) { if (!r.ok) throw 0; S.mode = 'sent'; S.step = DONE; render(); })
+        .catch(mailFallback);
+    } else { mailFallback(); }
+  }
+  function mailFallback() {
+    S.mode = 'mail';
+    window.location.href = 'mailto:' + MAIL + '?subject=' + encodeURIComponent('Anfrage über saltymoms.studio') + '&body=' + encodeURIComponent('Hallo Tatjana,\n\nich habe den Fragebogen ausgefüllt:\n\n' + summary() + '\n\nLiebe Grüße\n' + S.name);
+    S.step = DONE; render();
+  }
+
+  function mailParts() {
+    return { su: 'Anfrage über saltymoms.studio', body: 'Hallo Tatjana,\n\nich habe den Fragebogen ausgefüllt:\n\n' + summary() + '\n\nLiebe Grüße\n' + S.name };
+  }
+  function renderDone() {
+    var d = el('div', 'done');
+    d.appendChild(el('h2', null, 'Danke, ' + S.name + ' 🤍'));
+    d.appendChild(el('p', null, S.mode === 'sent'
+      ? 'Deine Angaben sind angekommen. Tatjana meldet sich persönlich bei dir.'
+      : 'Dein E-Mail-Programm hat sich mit deinen Angaben geöffnet – schick die Nachricht einfach ab. Hat sich nichts geöffnet? Dann nutze eine der Möglichkeiten unten. Sobald deine Nachricht bei mir ist, melde ich mich persönlich.'));
+    if (S.mode !== 'sent') {
+      var p = mailParts();
+      var g = el('a', 'btn', 'In Gmail im Browser öffnen');
+      g.href = 'https://mail.google.com/mail/?view=cm&fs=1&to=' + encodeURIComponent(MAIL) + '&su=' + encodeURIComponent(p.su) + '&body=' + encodeURIComponent(p.body);
+      g.target = '_blank'; g.rel = 'noopener';
+      d.appendChild(g);
+      var c = el('button', 'btn btn-ghost', 'Antworten kopieren'); c.type = 'button';
+      c.style.display = 'block'; c.style.margin = '0.8rem auto 0';
+      c.onclick = function () {
+        var done = function () { c.textContent = 'Kopiert ✓ – schick sie an ' + MAIL; };
+        if (navigator.clipboard) { navigator.clipboard.writeText(p.body).then(done, done); }
+        else { var t = el('textarea'); t.value = p.body; document.body.appendChild(t); t.select(); try { document.execCommand('copy'); } catch (e) {} document.body.removeChild(t); done(); }
+      };
+      d.appendChild(c);
+    }
+    var a = el('a', 'btn btn-ghost', 'Oder auf Instagram schreiben'); a.href = 'https://www.instagram.com/saltymoms.studio'; a.target = '_blank'; a.rel = 'noopener';
+    a.style.display = 'block'; a.style.margin = '0.4rem auto 0'; a.style.width = 'fit-content';
+    d.appendChild(a);
+    root.appendChild(d);
+  }
+
+  render();
+})();
+</script>
+</body>
+</html>
